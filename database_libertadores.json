@@ -2763,6 +2763,3017 @@
         "overall": 79
       }
     ]
-    }
+    },"1964": {
+      "Independiente": [
+        {
+          "nome": "Santoro",
+          "posicao": "GOL",
+          "overall": 83
+        },
+        {
+          "nome": "Toriani",
+          "posicao": "GOL",
+          "overall": 75
+        },
+        {
+          "nome": "Ferreiro",
+          "posicao": "LD, ZAG",
+          "overall": 85
+        },
+        {
+          "nome": "Navarro",
+          "posicao": "ZAG",
+          "overall": 84
+        },
+        {
+          "nome": "Acevedo",
+          "posicao": "ZAG",
+          "overall": 81
+        },
+        {
+          "nome": "Guzmán",
+          "posicao": "ZAG",
+          "overall": 79
+        },
+        {
+          "nome": "Rolan",
+          "posicao": "LE, ZAG",
+          "overall": 83
+        },
+        {
+          "nome": "Maldonado",
+          "posicao": "VOL, MC",
+          "overall": 82
+        },
+        {
+          "nome": "Zerrillo",
+          "posicao": "VOL",
+          "overall": 76
+        },
+        {
+          "nome": "Mura",
+          "posicao": "MC, MEI",
+          "overall": 80
+        },
+        {
+          "nome": "Prospitti",
+          "posicao": "MEI, CA",
+          "overall": 81
+        },
+        {
+          "nome": "Bernao",
+          "posicao": "PD",
+          "overall": 87
+        },
+        {
+          "nome": "Mario Rodríguez",
+          "posicao": "CA",
+          "overall": 86
+        },
+        {
+          "nome": "Savoy",
+          "posicao": "PE, MEI",
+          "overall": 85
+        },
+        {
+          "nome": "Suárez",
+          "posicao": "CA",
+          "overall": 78
+        },
+        {
+          "nome": "Rudzki",
+          "posicao": "CA, PD",
+          "overall": 76
+        }
+      ],"Aurora": [
+      {
+        "nome": "José Issa",
+        "posicao": "GOL",
+        "overall": 72
+      },
+      {
+        "nome": "Reyes",
+        "posicao": "GOL",
+        "overall": 62
+      },
+      {
+        "nome": "C. Vargas",
+        "posicao": "LD, ZAG",
+        "overall": 66
+      },
+      {
+        "nome": "Rocabado",
+        "posicao": "ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "J. Quiroga",
+        "posicao": "ZAG",
+        "overall": 67
+      },
+      {
+        "nome": "Lora",
+        "posicao": "LE, ZAG",
+        "overall": 68
+      },
+      {
+        "nome": "J. Herbas",
+        "posicao": "VOL, MC",
+        "overall": 70
+      },
+      {
+        "nome": "Cabrera",
+        "posicao": "VOL",
+        "overall": 68
+      },
+      {
+        "nome": "Rivero",
+        "posicao": "MC, VOL",
+        "overall": 65
+      },
+      {
+        "nome": "Ausberto García",
+        "posicao": "MEI, MC",
+        "overall": 72
+      },
+      {
+        "nome": "Máximo Alcócer",
+        "posicao": "CA",
+        "overall": 70
+      },
+      {
+        "nome": "Agreda",
+        "posicao": "PE, MEI",
+        "overall": 66
+      },
+      {
+        "nome": "Arévalo",
+        "posicao": "PE, CA",
+        "overall": 65
+      },
+      {
+        "nome": "E. Pérez",
+        "posicao": "CA",
+        "overall": 65
+      },
+      {
+        "nome": "Valderrama",
+        "posicao": "PD",
+        "overall": 64
+      }
+    ],"Santos": [
+      {
+        "nome": "Gylmar",
+        "posicao": "GOL",
+        "overall": 90
+      },
+      {
+        "nome": "Laércio",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Ismael",
+        "posicao": "LD, ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Lima",
+        "posicao": "LD, VOL, ZAG, LE",
+        "overall": 87
+      },
+      {
+        "nome": "Mauro",
+        "posicao": "ZAG",
+        "overall": 88
+      },
+      {
+        "nome": "Modesto",
+        "posicao": "ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Dalmo",
+        "posicao": "LE, ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Geraldino",
+        "posicao": "LE",
+        "overall": 78
+      },
+      {
+        "nome": "Zito",
+        "posicao": "VOL, MC",
+        "overall": 89
+      },
+      {
+        "nome": "Mengálvio",
+        "posicao": "MC, MEI",
+        "overall": 86
+      },
+      {
+        "nome": "Almir Pernambuquinho",
+        "posicao": "MEI, CA",
+        "overall": 84
+      },
+      {
+        "nome": "Pelé",
+        "posicao": "MEI, CA",
+        "overall": 99
+      },
+      {
+        "nome": "Coutinho",
+        "posicao": "CA",
+        "overall": 89
+      },
+      {
+        "nome": "Toninho Guerreiro",
+        "posicao": "CA",
+        "overall": 84
+      },
+      {
+        "nome": "Pepe",
+        "posicao": "PE, CA",
+        "overall": 89
+      },
+      {
+        "nome": "Dorval",
+        "posicao": "PD",
+        "overall": 88
+      },
+      {
+        "nome": "Peixinho",
+        "posicao": "PD, PE",
+        "overall": 79
+      }
+    ],"Bahia": [
+      {
+        "nome": "Nadinho",
+        "posicao": "GOL",
+        "overall": 81
+      },
+      {
+        "nome": "Hélio",
+        "posicao": "LD, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Henrique",
+        "posicao": "ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Roberto Rebouças",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Vicente",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Russo",
+        "posicao": "LE, LD",
+        "overall": 75
+      },
+      {
+        "nome": "Florisvaldo",
+        "posicao": "VOL, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Mário",
+        "posicao": "VOL, MC",
+        "overall": 80
+      },
+      {
+        "nome": "Nilsinho",
+        "posicao": "MC, MEI",
+        "overall": 77
+      },
+      {
+        "nome": "Astério",
+        "posicao": "MEI, PD",
+        "overall": 76
+      },
+      {
+        "nome": "Hamilton",
+        "posicao": "CA",
+        "overall": 78
+      },
+      {
+        "nome": "Carlito",
+        "posicao": "CA",
+        "overall": 79
+      },
+      {
+        "nome": "Alencar",
+        "posicao": "CA",
+        "overall": 76
+      },
+      {
+        "nome": "Vevé",
+        "posicao": "PE, PD",
+        "overall": 77
+      },
+      {
+        "nome": "Biriba",
+        "posicao": "PE, CA",
+        "overall": 80
+      }
+    ],"Colo-Colo": [
+      {
+        "nome": "Escuti",
+        "posicao": "GOL",
+        "overall": 79
+      },
+      {
+        "nome": "Santander",
+        "posicao": "GOL",
+        "overall": 76
+      },
+      {
+        "nome": "Chacón",
+        "posicao": "LD, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Humberto Cruz",
+        "posicao": "ZAG, LD",
+        "overall": 83
+      },
+      {
+        "nome": "Lepe",
+        "posicao": "ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Montalva",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "José González",
+        "posicao": "LE, ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Mario Ortiz",
+        "posicao": "VOL, MC",
+        "overall": 78
+      },
+      {
+        "nome": "Soto",
+        "posicao": "VOL, MC",
+        "overall": 76
+      },
+      {
+        "nome": "Guevara",
+        "posicao": "MC",
+        "overall": 75
+      },
+      {
+        "nome": "Hormazábal",
+        "posicao": "MEI, MC",
+        "overall": 80
+      },
+      {
+        "nome": "Chamaco Valdés",
+        "posicao": "MEI, MC",
+        "overall": 87
+      },
+      {
+        "nome": "Walter Jiménez",
+        "posicao": "MEI, CA",
+        "overall": 80
+      },
+      {
+        "nome": "Mario Moreno",
+        "posicao": "PD",
+        "overall": 82
+      },
+      {
+        "nome": "Luis Hernán Álvarez",
+        "posicao": "CA",
+        "overall": 82
+      },
+      {
+        "nome": "Bello",
+        "posicao": "PE, CA",
+        "overall": 78
+      },
+      {
+        "nome": "Álamos",
+        "posicao": "PE, CA",
+        "overall": 76
+      }
+    ],"Millonarios": [
+      {
+        "nome": "Centurión",
+        "posicao": "GOL",
+        "overall": 79
+      },
+      {
+        "nome": "Mosquera",
+        "posicao": "GOL",
+        "overall": 74
+      },
+      {
+        "nome": "Alarcón",
+        "posicao": "LD, ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Bolla",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Jaime González",
+        "posicao": "ZAG",
+        "overall": 74
+      },
+      {
+        "nome": "Conrado",
+        "posicao": "LE, ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Castaño",
+        "posicao": "VOL, ZAG",
+        "overall": 73
+      },
+      {
+        "nome": "R. Díaz",
+        "posicao": "VOL, MC",
+        "overall": 77
+      },
+      {
+        "nome": "Campillo",
+        "posicao": "MC, VOL",
+        "overall": 76
+      },
+      {
+        "nome": "José Romeiro",
+        "posicao": "MEI, MC",
+        "overall": 80
+      },
+      {
+        "nome": "Gómez",
+        "posicao": "MEI, MC",
+        "overall": 76
+      },
+      {
+        "nome": "Delio Gamboa",
+        "posicao": "MEI, CA",
+        "overall": 85
+      },
+      {
+        "nome": "Parodi",
+        "posicao": "CA",
+        "overall": 81
+      },
+      {
+        "nome": "C. Arango",
+        "posicao": "CA, MEI",
+        "overall": 80
+      },
+      {
+        "nome": "Klinger",
+        "posicao": "CA, PD",
+        "overall": 79
+      },
+      {
+        "nome": "Pizarro",
+        "posicao": "CA, PE",
+        "overall": 79
+      },
+      {
+        "nome": "Gando",
+        "posicao": "PD",
+        "overall": 77
+      }
+    ],"Barcelona de Guayaquil": [
+      {
+        "nome": "Ansaldo",
+        "posicao": "GOL",
+        "overall": 80
+      },
+      {
+        "nome": "Balseca",
+        "posicao": "GOL",
+        "overall": 70
+      },
+      {
+        "nome": "Alfonso Macías",
+        "posicao": "LD, ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Lecaro",
+        "posicao": "ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Bustamante",
+        "posicao": "ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Patterson",
+        "posicao": "ZAG, LE",
+        "overall": 77
+      },
+      {
+        "nome": "Luciano Macías",
+        "posicao": "LE, ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Zambrano",
+        "posicao": "VOL, MC",
+        "overall": 75
+      },
+      {
+        "nome": "Calderón",
+        "posicao": "VOL, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Cañarte",
+        "posicao": "MEI, PE",
+        "overall": 79
+      },
+      {
+        "nome": "Helio Cruz",
+        "posicao": "MC, MEI",
+        "overall": 76
+      },
+      {
+        "nome": "Washington Muñoz",
+        "posicao": "PD, CA",
+        "overall": 83
+      },
+      {
+        "nome": "Cantos",
+        "posicao": "CA",
+        "overall": 78
+      },
+      {
+        "nome": "Nivaldo",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Jair da Conceição",
+        "posicao": "PE, MEI",
+        "overall": 76
+      },
+      {
+        "nome": "Iris López",
+        "posicao": "CA, PD",
+        "overall": 74
+      }
+    ],"Cerro Porteño": [
+      {
+        "nome": "Villanueva",
+        "posicao": "GOL",
+        "overall": 78
+      },
+      {
+        "nome": "Montes",
+        "posicao": "GOL",
+        "overall": 71
+      },
+      {
+        "nome": "Breglia",
+        "posicao": "LD, ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Pablo Rojas",
+        "posicao": "ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Iramain",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "A. González",
+        "posicao": "ZAG",
+        "overall": 74
+      },
+      {
+        "nome": "Maggi",
+        "posicao": "LE, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Mendiguren",
+        "posicao": "VOL, MC",
+        "overall": 78
+      },
+      {
+        "nome": "Osorio",
+        "posicao": "VOL",
+        "overall": 75
+      },
+      {
+        "nome": "Cárdenas",
+        "posicao": "MC, MEI",
+        "overall": 74
+      },
+      {
+        "nome": "J.C. Rojas",
+        "posicao": "MEI, CA",
+        "overall": 81
+      },
+      {
+        "nome": "Basilio Jara",
+        "posicao": "CA, PD",
+        "overall": 80
+      },
+      {
+        "nome": "Mora",
+        "posicao": "CA",
+        "overall": 78
+      },
+      {
+        "nome": "Cabral",
+        "posicao": "PD",
+        "overall": 76
+      },
+      {
+        "nome": "Ortíz",
+        "posicao": "PE",
+        "overall": 76
+      },
+      {
+        "nome": "Valdez",
+        "posicao": "CA",
+        "overall": 75
+      }
+    ],"Alianza Lima": [
+      {
+        "nome": "Bazán",
+        "posicao": "GOL",
+        "overall": 77
+      },
+      {
+        "nome": "Valle",
+        "posicao": "GOL",
+        "overall": 72
+      },
+      {
+        "nome": "Tenemás",
+        "posicao": "LD, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "De la Vega",
+        "posicao": "ZAG, VOL",
+        "overall": 80
+      },
+      {
+        "nome": "Guzmán",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Rivas",
+        "posicao": "LE, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Gracco",
+        "posicao": "ZAG",
+        "overall": 73
+      },
+      {
+        "nome": "Zegarra",
+        "posicao": "MEI, MC",
+        "overall": 85
+      },
+      {
+        "nome": "Ruiz",
+        "posicao": "VOL, MC",
+        "overall": 76
+      },
+      {
+        "nome": "Lobatón",
+        "posicao": "MC, VOL",
+        "overall": 77
+      },
+      {
+        "nome": "Perico León",
+        "posicao": "CA",
+        "overall": 87
+      },
+      {
+        "nome": "Zavala",
+        "posicao": "PD, CA",
+        "overall": 76
+      },
+      {
+        "nome": "Vargas",
+        "posicao": "PE, MEI",
+        "overall": 78
+      },
+      {
+        "nome": "Guzmán Sánchez",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Sanguinetti",
+        "posicao": "CA, PE",
+        "overall": 74
+      }
+    ],"Nacional": [
+      {
+        "nome": "Sosa",
+        "posicao": "GOL",
+        "overall": 84
+      },
+      {
+        "nome": "Méndez",
+        "posicao": "LD, ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Emilio Álvarez",
+        "posicao": "ZAG",
+        "overall": 85
+      },
+      {
+        "nome": "Manicera",
+        "posicao": "ZAG",
+        "overall": 84
+      },
+      {
+        "nome": "Leites",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "E. Baeza",
+        "posicao": "LE, ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Eliseo Álvarez",
+        "posicao": "VOL, MC",
+        "overall": 82
+      },
+      {
+        "nome": "Douksas",
+        "posicao": "MC, MEI",
+        "overall": 81
+      },
+      {
+        "nome": "Domingo Pérez",
+        "posicao": "PD, MEI",
+        "overall": 83
+      },
+      {
+        "nome": "Sanfilippo",
+        "posicao": "CA",
+        "overall": 88
+      },
+      {
+        "nome": "Oyarbide",
+        "posicao": "CA, MEI",
+        "overall": 80
+      },
+      {
+        "nome": "Bergara",
+        "posicao": "PE, CA",
+        "overall": 81
+      },
+      {
+        "nome": "Jaburú",
+        "posicao": "CA",
+        "overall": 78
+      },
+      {
+        "nome": "Urruzmendi",
+        "posicao": "PE, PD",
+        "overall": 79
+      },
+      {
+        "nome": "S. Arias",
+        "posicao": "CA",
+        "overall": 77
+      }
+    ],"Deportivo Italia": [
+      {
+        "nome": "Fasano",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "H. Gil",
+        "posicao": "GOL",
+        "overall": 68
+      },
+      {
+        "nome": "Freddy Ellie",
+        "posicao": "LD, ZAG",
+        "overall": 71
+      },
+      {
+        "nome": "Vicente Arruda",
+        "posicao": "ZAG",
+        "overall": 74
+      },
+      {
+        "nome": "Nitti",
+        "posicao": "ZAG",
+        "overall": 73
+      },
+      {
+        "nome": "D'Ascanio",
+        "posicao": "ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "Zaragoza",
+        "posicao": "LE, ZAG",
+        "overall": 70
+      },
+      {
+        "nome": "González",
+        "posicao": "LE",
+        "overall": 68
+      },
+      {
+        "nome": "Zezinho",
+        "posicao": "VOL, MC",
+        "overall": 74
+      },
+      {
+        "nome": "B. Lima",
+        "posicao": "VOL",
+        "overall": 71
+      },
+      {
+        "nome": "Milano",
+        "posicao": "MC, MEI",
+        "overall": 72
+      },
+      {
+        "nome": "Jaime",
+        "posicao": "MEI, MC",
+        "overall": 75
+      },
+      {
+        "nome": "Iran",
+        "posicao": "MEI, CA",
+        "overall": 72
+      },
+      {
+        "nome": "Paulinho",
+        "posicao": "PD, CA",
+        "overall": 75
+      },
+      {
+        "nome": "Roberto",
+        "posicao": "CA",
+        "overall": 74
+      },
+      {
+        "nome": "Elmo",
+        "posicao": "PE, CA",
+        "overall": 73
+      },
+      {
+        "nome": "Agostino",
+        "posicao": "CA",
+        "overall": 69
+      }
+    ]
+    },"1965": {
+    "Independiente": [
+      {
+        "nome": "Santoro",
+        "posicao": "GOL",
+        "overall": 85
+      },
+      {
+        "nome": "Trucchia",
+        "posicao": "GOL",
+        "overall": 74
+      },
+      {
+        "nome": "Ferreiro",
+        "posicao": "LD, ZAG",
+        "overall": 86
+      },
+      {
+        "nome": "Navarro",
+        "posicao": "ZAG",
+        "overall": 85
+      },
+      {
+        "nome": "Acevedo",
+        "posicao": "ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Guzmán",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Pavoni",
+        "posicao": "LE",
+        "overall": 85
+      },
+      {
+        "nome": "Mori",
+        "posicao": "VOL, MC",
+        "overall": 81
+      },
+      {
+        "nome": "Mura",
+        "posicao": "MC, MEI",
+        "overall": 81
+      },
+      {
+        "nome": "Maldonado",
+        "posicao": "VOL, ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Vicente de la Mata",
+        "posicao": "MEI, MC",
+        "overall": 80
+      },
+      {
+        "nome": "Bernao",
+        "posicao": "PD",
+        "overall": 88
+      },
+      {
+        "nome": "Mario Rodríguez",
+        "posicao": "CA",
+        "overall": 86
+      },
+      {
+        "nome": "Savoy",
+        "posicao": "PE, MEI",
+        "overall": 86
+      },
+      {
+        "nome": "Avallay",
+        "posicao": "CA",
+        "overall": 79
+      },
+      {
+        "nome": "Suárez",
+        "posicao": "CA",
+        "overall": 78
+      }
+    ],"Boca Juniors": [
+      {
+        "nome": "Roma",
+        "posicao": "GOL",
+        "overall": 86
+      },
+      {
+        "nome": "Errea",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Carmelo Simeone",
+        "posicao": "LD, ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Silveira",
+        "posicao": "ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Magdalena",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Sacchi",
+        "posicao": "ZAG, VOL",
+        "overall": 80
+      },
+      {
+        "nome": "Marzolini",
+        "posicao": "LE",
+        "overall": 89
+      },
+      {
+        "nome": "Rattín",
+        "posicao": "VOL, MC",
+        "overall": 88
+      },
+      {
+        "nome": "Rulli",
+        "posicao": "MC, VOL",
+        "overall": 79
+      },
+      {
+        "nome": "Menéndez",
+        "posicao": "MEI, MC",
+        "overall": 84
+      },
+      {
+        "nome": "Rojitas",
+        "posicao": "MEI, CA",
+        "overall": 87
+      },
+      {
+        "nome": "Pianetti",
+        "posicao": "PD, PE",
+        "overall": 81
+      },
+      {
+        "nome": "Alfredo Rojas",
+        "posicao": "CA",
+        "overall": 86
+      },
+      {
+        "nome": "Grillo",
+        "posicao": "CA, MEI",
+        "overall": 80
+      },
+      {
+        "nome": "Alberto González",
+        "posicao": "PE, MC",
+        "overall": 83
+      },
+      {
+        "nome": "Ayres Moraes",
+        "posicao": "ZAG, LD",
+        "overall": 78
+      },
+      {
+        "nome": "Callá",
+        "posicao": "CA, PD",
+        "overall": 77
+      }
+    ],"The Strongest": [
+      {
+        "nome": "Cobo",
+        "posicao": "GOL",
+        "overall": 70
+      },
+      {
+        "nome": "Soliz",
+        "posicao": "GOL",
+        "overall": 64
+      },
+      {
+        "nome": "Peña",
+        "posicao": "LD, ZAG",
+        "overall": 68
+      },
+      {
+        "nome": "Max Ramírez",
+        "posicao": "ZAG",
+        "overall": 72
+      },
+      {
+        "nome": "Torres",
+        "posicao": "ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "Quiroga",
+        "posicao": "LE, ZAG",
+        "overall": 67
+      },
+      {
+        "nome": "Rolando Vargas",
+        "posicao": "VOL, MC",
+        "overall": 73
+      },
+      {
+        "nome": "Ágreda",
+        "posicao": "VOL, MC",
+        "overall": 68
+      },
+      {
+        "nome": "Maldonado",
+        "posicao": "MC, MEI",
+        "overall": 66
+      },
+      {
+        "nome": "Di Lorenzo",
+        "posicao": "MEI, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Espinoza",
+        "posicao": "MEI, PE",
+        "overall": 69
+      },
+      {
+        "nome": "Jorge Vargas",
+        "posicao": "CA",
+        "overall": 71
+      },
+      {
+        "nome": "Moreno",
+        "posicao": "CA, PD",
+        "overall": 70
+      },
+      {
+        "nome": "Franco",
+        "posicao": "PE, CA",
+        "overall": 67
+      },
+      {
+        "nome": "Quevedo",
+        "posicao": "PD",
+        "overall": 66
+      }
+    ],"Santos": [
+      {
+        "nome": "Gylmar",
+        "posicao": "GOL",
+        "overall": 89
+      },
+      {
+        "nome": "Laércio",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Carlos Alberto Torres",
+        "posicao": "LD",
+        "overall": 88
+      },
+      {
+        "nome": "Ismael",
+        "posicao": "LD, ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Mauro",
+        "posicao": "ZAG",
+        "overall": 87
+      },
+      {
+        "nome": "Orlando Peçanha",
+        "posicao": "ZAG",
+        "overall": 86
+      },
+      {
+        "nome": "Geraldino",
+        "posicao": "LE",
+        "overall": 79
+      },
+      {
+        "nome": "Lima",
+        "posicao": "VOL, LD, ZAG, LE",
+        "overall": 88
+      },
+      {
+        "nome": "Zito",
+        "posicao": "VOL, MC",
+        "overall": 88
+      },
+      {
+        "nome": "Mengálvio",
+        "posicao": "MC, MEI",
+        "overall": 85
+      },
+      {
+        "nome": "Pelé",
+        "posicao": "MEI, CA",
+        "overall": 99
+      },
+      {
+        "nome": "Coutinho",
+        "posicao": "CA",
+        "overall": 88
+      },
+      {
+        "nome": "Toninho Guerreiro",
+        "posicao": "CA",
+        "overall": 85
+      },
+      {
+        "nome": "Dorval",
+        "posicao": "PD",
+        "overall": 87
+      },
+      {
+        "nome": "Pepe",
+        "posicao": "PE",
+        "overall": 87
+      },
+      {
+        "nome": "Peixinho",
+        "posicao": "PD, PE",
+        "overall": 79
+      },
+      {
+        "nome": "Abel",
+        "posicao": "PE, MEI",
+        "overall": 78
+      }
+    ],"Universidad de Chile": [
+      {
+        "nome": "Astorga",
+        "posicao": "GOL",
+        "overall": 81
+      },
+      {
+        "nome": "Nef",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Eyzaguirre",
+        "posicao": "LD",
+        "overall": 84
+      },
+      {
+        "nome": "Donoso",
+        "posicao": "ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Contreras",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Villanueva",
+        "posicao": "LE",
+        "overall": 78
+      },
+      {
+        "nome": "Moris",
+        "posicao": "ZAG, VOL",
+        "overall": 76
+      },
+      {
+        "nome": "Hodge",
+        "posicao": "VOL, MC",
+        "overall": 81
+      },
+      {
+        "nome": "Musso",
+        "posicao": "VOL, MC",
+        "overall": 80
+      },
+      {
+        "nome": "Marcos",
+        "posicao": "MC, MEI",
+        "overall": 83
+      },
+      {
+        "nome": "Ernesto Álvarez",
+        "posicao": "MEI, CA",
+        "overall": 82
+      },
+      {
+        "nome": "Yávar",
+        "posicao": "MEI, MC",
+        "overall": 77
+      },
+      {
+        "nome": "Pedro Araya",
+        "posicao": "PD",
+        "overall": 83
+      },
+      {
+        "nome": "Carlos Campos",
+        "posicao": "CA",
+        "overall": 85
+      },
+      {
+        "nome": "Leonel Sánchez",
+        "posicao": "PE",
+        "overall": 87
+      },
+      {
+        "nome": "Orellana",
+        "posicao": "PE, CA",
+        "overall": 76
+      }
+    ],"Deportivo Quito": [
+      {
+        "nome": "Brizuela",
+        "posicao": "GOL",
+        "overall": 73
+      },
+      {
+        "nome": "Bores",
+        "posicao": "GOL",
+        "overall": 67
+      },
+      {
+        "nome": "Utreras",
+        "posicao": "LD, ZAG",
+        "overall": 72
+      },
+      {
+        "nome": "Alvarado",
+        "posicao": "ZAG",
+        "overall": 70
+      },
+      {
+        "nome": "Méndez",
+        "posicao": "ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "Sánchez",
+        "posicao": "LE, ZAG",
+        "overall": 68
+      },
+      {
+        "nome": "Héctor Morales",
+        "posicao": "VOL, ZAG",
+        "overall": 71
+      },
+      {
+        "nome": "Calderón",
+        "posicao": "VOL, MC",
+        "overall": 70
+      },
+      {
+        "nome": "Ordóñez",
+        "posicao": "MC, MEI",
+        "overall": 69
+      },
+      {
+        "nome": "Ernesto Guerra",
+        "posicao": "MEI, CA",
+        "overall": 74
+      },
+      {
+        "nome": "Pérez",
+        "posicao": "MEI, MC",
+        "overall": 68
+      },
+      {
+        "nome": "Contreras",
+        "posicao": "PD",
+        "overall": 69
+      },
+      {
+        "nome": "Battaini",
+        "posicao": "CA, MEI",
+        "overall": 79
+      },
+      {
+        "nome": "Barreto",
+        "posicao": "CA",
+        "overall": 73
+      },
+      {
+        "nome": "A. Martínez",
+        "posicao": "CA",
+        "overall": 68
+      },
+      {
+        "nome": "Torres",
+        "posicao": "PE, CA",
+        "overall": 68
+      }
+    ],"Guaraní": [
+      {
+        "nome": "Isidro Alonso",
+        "posicao": "GOL",
+        "overall": 76
+      },
+      {
+        "nome": "Aguilera",
+        "posicao": "GOL",
+        "overall": 74
+      },
+      {
+        "nome": "Fabián Muñoz",
+        "posicao": "LD, ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Patiño",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Sergio Rojas",
+        "posicao": "ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Ovidio Mencia",
+        "posicao": "LE, ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Igarza",
+        "posicao": "VOL, MC",
+        "overall": 76
+      },
+      {
+        "nome": "Araújo",
+        "posicao": "VOL",
+        "overall": 74
+      },
+      {
+        "nome": "Cecilio Martínez",
+        "posicao": "MC, VOL",
+        "overall": 75
+      },
+      {
+        "nome": "Arsenio Valdez",
+        "posicao": "MEI, MC",
+        "overall": 78
+      },
+      {
+        "nome": "Oppe Quiñónez",
+        "posicao": "MEI, CA",
+        "overall": 80
+      },
+      {
+        "nome": "Juárez",
+        "posicao": "PD, CA",
+        "overall": 76
+      },
+      {
+        "nome": "Juan Graciano González",
+        "posicao": "CA",
+        "overall": 79
+      },
+      {
+        "nome": "Genaro García",
+        "posicao": "PE",
+        "overall": 77
+      },
+      {
+        "nome": "Felipe Osorio",
+        "posicao": "CA",
+        "overall": 75
+      }
+    ],"Universitario": [
+      {
+        "nome": "Dimas Zegarra",
+        "posicao": "GOL",
+        "overall": 79
+      },
+      {
+        "nome": "Rubén Correa",
+        "posicao": "GOL",
+        "overall": 74
+      },
+      {
+        "nome": "Ismael Soria",
+        "posicao": "LD, ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "José Fernández",
+        "posicao": "ZAG",
+        "overall": 83
+      },
+      {
+        "nome": "Arguedas",
+        "posicao": "ZAG, VOL",
+        "overall": 78
+      },
+      {
+        "nome": "Jorge Fernández",
+        "posicao": "ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Nicolás Fuentes",
+        "posicao": "LE",
+        "overall": 82
+      },
+      {
+        "nome": "Cruzado",
+        "posicao": "VOL, MC",
+        "overall": 81
+      },
+      {
+        "nome": "José Espinoza",
+        "posicao": "VOL",
+        "overall": 75
+      },
+      {
+        "nome": "Alejandro Guzmán",
+        "posicao": "MC, MEI",
+        "overall": 78
+      },
+      {
+        "nome": "Oscar Ríos",
+        "posicao": "MEI, CA",
+        "overall": 76
+      },
+      {
+        "nome": "Calatayud",
+        "posicao": "PD",
+        "overall": 80
+      },
+      {
+        "nome": "Ángel Uribe",
+        "posicao": "CA",
+        "overall": 84
+      },
+      {
+        "nome": "Cassaretto",
+        "posicao": "CA",
+        "overall": 81
+      },
+      {
+        "nome": "Enrique Rodríguez",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Víctor Lobatón",
+        "posicao": "PE, CA",
+        "overall": 79
+      }
+    ],"Peñarol": [
+      {
+        "nome": "Mazurkiewicz",
+        "posicao": "GOL",
+        "overall": 88
+      },
+      {
+        "nome": "Taibo",
+        "posicao": "GOL",
+        "overall": 77
+      },
+      {
+        "nome": "Pablo Forlán",
+        "posicao": "LD, ZAG",
+        "overall": 85
+      },
+      {
+        "nome": "Carlos Pérez",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Luis Varela",
+        "posicao": "ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Nelson Díaz",
+        "posicao": "ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Omar Caetano",
+        "posicao": "LE",
+        "overall": 83
+      },
+      {
+        "nome": "Néstor Gonçalves",
+        "posicao": "VOL, ZAG",
+        "overall": 87
+      },
+      {
+        "nome": "Aguerre",
+        "posicao": "VOL, MC",
+        "overall": 78
+      },
+      {
+        "nome": "Pedro Rocha",
+        "posicao": "MEI, MC",
+        "overall": 89
+      },
+      {
+        "nome": "Dardo Pérez",
+        "posicao": "MC, MEI",
+        "overall": 77
+      },
+      {
+        "nome": "Abbadie",
+        "posicao": "PD",
+        "overall": 86
+      },
+      {
+        "nome": "Alberto Spencer",
+        "posicao": "CA",
+        "overall": 91
+      },
+      {
+        "nome": "Héctor Silva",
+        "posicao": "CA, MEI",
+        "overall": 84
+      },
+      {
+        "nome": "Reznik",
+        "posicao": "CA",
+        "overall": 78
+      },
+      {
+        "nome": "Juan Joya",
+        "posicao": "PE",
+        "overall": 85
+      }
+    ],"Deportivo Galicia": [
+      {
+        "nome": "Celso Mendes",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Sala",
+        "posicao": "GOL",
+        "overall": 68
+      },
+      {
+        "nome": "Pérez",
+        "posicao": "LD, ZAG",
+        "overall": 70
+      },
+      {
+        "nome": "David",
+        "posicao": "ZAG",
+        "overall": 73
+      },
+      {
+        "nome": "Malazzo",
+        "posicao": "ZAG",
+        "overall": 72
+      },
+      {
+        "nome": "Rocha",
+        "posicao": "ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "González",
+        "posicao": "LE, ZAG",
+        "overall": 68
+      },
+      {
+        "nome": "Danilo",
+        "posicao": "VOL, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Voglino",
+        "posicao": "MC, VOL",
+        "overall": 72
+      },
+      {
+        "nome": "Melo",
+        "posicao": "MC, MEI",
+        "overall": 71
+      },
+      {
+        "nome": "García",
+        "posicao": "MEI, MC",
+        "overall": 70
+      },
+      {
+        "nome": "Alves",
+        "posicao": "PD",
+        "overall": 71
+      },
+      {
+        "nome": "Roberto",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Chacho",
+        "posicao": "CA, MEI",
+        "overall": 73
+      },
+      {
+        "nome": "Scardillo",
+        "posicao": "PE, CA",
+        "overall": 72
+      }
+    ]
+  },"1966": {
+    "Independiente": [
+      {
+        "nome": "Santoro",
+        "posicao": "GOL",
+        "overall": 86
+      },
+      {
+        "nome": "Trucchia",
+        "posicao": "GOL",
+        "overall": 74
+      },
+      {
+        "nome": "Ferreiro",
+        "posicao": "LD, ZAG",
+        "overall": 86
+      },
+      {
+        "nome": "Navarro",
+        "posicao": "ZAG",
+        "overall": 84
+      },
+      {
+        "nome": "Acevedo",
+        "posicao": "ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Pavoni",
+        "posicao": "LE",
+        "overall": 86
+      },
+      {
+        "nome": "Maldonado",
+        "posicao": "VOL, ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Pastoriza",
+        "posicao": "VOL, MC",
+        "overall": 86
+      },
+      {
+        "nome": "Mura",
+        "posicao": "MC, MEI",
+        "overall": 80
+      },
+      {
+        "nome": "Vicente de la Mata",
+        "posicao": "MEI, MC",
+        "overall": 79
+      },
+      {
+        "nome": "Bernao",
+        "posicao": "PD",
+        "overall": 88
+      },
+      {
+        "nome": "Artime",
+        "posicao": "CA",
+        "overall": 89
+      },
+      {
+        "nome": "Mario Rodríguez",
+        "posicao": "CA", "overall": 85
+      },
+      {
+        "nome": "Savoy",
+        "posicao": "PE, MEI",
+        "overall": 86
+      },
+      {
+        "nome": "Tarabini",
+        "posicao": "PE", "overall": 84
+      }
+    ],"Boca Juniors": [
+      {
+        "nome": "Roma",
+        "posicao": "GOL",
+        "overall": 86
+      },
+      {
+        "nome": "Errea",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Carmelo Simeone",
+        "posicao": "LD, ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Magdalena",
+        "posicao": "ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Silveira",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Sacchi",
+        "posicao": "ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Marzolini",
+        "posicao": "LE",
+        "overall": 89
+      },
+      {
+        "nome": "Rattín",
+        "posicao": "VOL, MC",
+        "overall": 88
+      },
+      {
+        "nome": "Zarich",
+        "posicao": "VOL, MC",
+        "overall": 77
+      },
+      {
+        "nome": "Menéndez",
+        "posicao": "MEI, MC",
+        "overall": 83
+      },
+      {
+        "nome": "Rojitas",
+        "posicao": "MEI, CA",
+        "overall": 87
+      },
+      {
+        "nome": "Pianetti",
+        "posicao": "PD, PE",
+        "overall": 81
+      },
+      {
+        "nome": "Alfredo Rojas",
+        "posicao": "CA",
+        "overall": 86
+      },
+      {
+        "nome": "Rey",
+        "posicao": "CA, PD",
+        "overall": 78
+      },
+      {
+        "nome": "Alberto González",
+        "posicao": "PE, MC",
+        "overall": 82
+      }
+    ],"River Plate": [
+      {
+        "nome": "Amadeo Carrizo",
+        "posicao": "GOL",
+        "overall": 88
+      },
+      {
+        "nome": "Gatti",
+        "posicao": "GOL",
+        "overall": 79
+      },
+      {
+        "nome": "Sainz",
+        "posicao": "LD, ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Matosas",
+        "posicao": "ZAG, VOL",
+        "overall": 85
+      },
+      {
+        "nome": "Guzmán",
+        "posicao": "ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Bordón",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Vieytez",
+        "posicao": "LE",
+        "overall": 80
+      },
+      {
+        "nome": "Sarnari",
+        "posicao": "VOL, MC",
+        "overall": 82
+      },
+      {
+        "nome": "Solari",
+        "posicao": "MC, VOL",
+        "overall": 80
+      },
+      {
+        "nome": "Ermindo Onega",
+        "posicao": "MEI, MC",
+        "overall": 87
+      },
+      {
+        "nome": "Loayza",
+        "posicao": "MEI, PD",
+        "overall": 81
+      },
+      {
+        "nome": "Cubilla",
+        "posicao": "PD",
+        "overall": 86
+      },
+      {
+        "nome": "Daniel Onega",
+        "posicao": "CA",
+        "overall": 88
+      },
+      {
+        "nome": "Mas",
+        "posicao": "PE",
+        "overall": 85
+      },
+      {
+        "nome": "Lallana",
+        "posicao": "CA",
+        "overall": 78
+      }
+    ],"Deportivo Municipal": [
+      {
+        "nome": "Issa",
+        "posicao": "GOL",
+        "overall": 73
+      },
+      {
+        "nome": "Lladó",
+        "posicao": "GOL",
+        "overall": 68
+      },
+      {
+        "nome": "Cainzo",
+        "posicao": "LD, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Torres",
+        "posicao": "ZAG",
+        "overall": 71
+      },
+      {
+        "nome": "Quiroga",
+        "posicao": "ZAG",
+        "overall": 70
+      },
+      {
+        "nome": "Di Lorenzo",
+        "posicao": "LE, ZAG",
+        "overall": 72
+      },
+      {
+        "nome": "Camacho",
+        "posicao": "VOL, ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Vargas",
+        "posicao": "VOL, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Quinteros",
+        "posicao": "MC, MEI",
+        "overall": 75
+      },
+      {
+        "nome": "Blacut",
+        "posicao": "MEI, PD",
+        "overall": 77
+      },
+      {
+        "nome": "Aguilera",
+        "posicao": "MEI, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Julio Torres",
+        "posicao": "CA",
+        "overall": 78
+      },
+      {
+        "nome": "Moyano",
+        "posicao": "CA",
+        "overall": 73
+      },
+      {
+        "nome": "Castillo",
+        "posicao": "PE, CA",
+        "overall": 72
+      },
+      {
+        "nome": "Padilla",
+        "posicao": "PD",
+        "overall": 70
+      }
+    ],"Jorge Wilstermann": [
+      {
+        "nome": "Zamorano",
+        "posicao": "GOL",
+        "overall": 71
+      },
+      {
+        "nome": "Cobo",
+        "posicao": "GOL",
+        "overall": 68
+      },
+      {
+        "nome": "Villarroel",
+        "posicao": "LD, ZAG",
+        "overall": 73
+      },
+      {
+        "nome": "Zeballos",
+        "posicao": "ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Trujillo",
+        "posicao": "ZAG",
+        "overall": 70
+      },
+      {
+        "nome": "Rocabado",
+        "posicao": "LE, ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "Soria",
+        "posicao": "VOL",
+        "overall": 72
+      },
+      {
+        "nome": "Ágreda",
+        "posicao": "VOL, MC",
+        "overall": 71
+      },
+      {
+        "nome": "Ausberto García",
+        "posicao": "MC, MEI",
+        "overall": 77
+      },
+      {
+        "nome": "Cabrera",
+        "posicao": "MEI, MC",
+        "overall": 72
+      },
+      {
+        "nome": "Guillermo",
+        "posicao": "PD, CA",
+        "overall": 70
+      },
+      {
+        "nome": "Máximo Alcócer",
+        "posicao": "CA, PD",
+        "overall": 76
+      },
+      {
+        "nome": "Renán López",
+        "posicao": "CA",
+        "overall": 80
+      },
+      {
+        "nome": "López",
+        "posicao": "PE",
+        "overall": 71
+      },
+      {
+        "nome": "Gómez",
+        "posicao": "CA",
+        "overall": 69
+      }
+    ],"Universidad de Chile": [
+      {
+        "nome": "Astorga",
+        "posicao": "GOL",
+        "overall": 81
+      },
+      {
+        "nome": "Nef",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Eyzaguirre",
+        "posicao": "LD",
+        "overall": 84
+      },
+      {
+        "nome": "Donoso",
+        "posicao": "ZAG",
+        "overall": 81
+      },
+      {
+        "nome": "Contreras",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Villanueva",
+        "posicao": "LE",
+        "overall": 78
+      },
+      {
+        "nome": "Moris",
+        "posicao": "ZAG, VOL",
+        "overall": 76
+      },
+      {
+        "nome": "Hodge",
+        "posicao": "VOL, MC",
+        "overall": 81
+      },
+      {
+        "nome": "Musso",
+        "posicao": "VOL, MC",
+        "overall": 80
+      },
+      {
+        "nome": "Marcos",
+        "posicao": "MC, MEI",
+        "overall": 83
+      },
+      {
+        "nome": "Ernesto Álvarez",
+        "posicao": "MEI, CA",
+        "overall": 82
+      },
+      {
+        "nome": "Yávar",
+        "posicao": "MEI, MC",
+        "overall": 78
+      },
+      {
+        "nome": "Pedro Araya",
+        "posicao": "PD",
+        "overall": 83
+      },
+      {
+        "nome": "Carlos Campos",
+        "posicao": "CA",
+        "overall": 85
+      },
+      {
+        "nome": "Leonel Sánchez",
+        "posicao": "PE",
+        "overall": 87
+      },
+      {
+        "nome": "Orellana",
+        "posicao": "PE, CA",
+        "overall": 76
+      }
+    ],"Universidad Católica": [
+      {
+        "nome": "Vallejos",
+        "posicao": "GOL",
+        "overall": 80
+      },
+      {
+        "nome": "F. Fernández",
+        "posicao": "GOL",
+        "overall": 73
+      },
+      {
+        "nome": "Villarroel",
+        "posicao": "LD, ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Díaz",
+        "posicao": "ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "La Guarda",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Adriazola",
+        "posicao": "LE",
+        "overall": 76
+      },
+      {
+        "nome": "Ignacio Prieto",
+        "posicao": "ZAG, VOL",
+        "overall": 83
+      },
+      {
+        "nome": "Isella",
+        "posicao": "VOL, MC",
+        "overall": 84
+      },
+      {
+        "nome": "Barrientos",
+        "posicao": "MC",
+        "overall": 76
+      },
+      {
+        "nome": "Inostroza",
+        "posicao": "MC, MEI",
+        "overall": 75
+      },
+      {
+        "nome": "Alberto Fouillioux",
+        "posicao": "MEI, CA",
+        "overall": 86
+      },
+      {
+        "nome": "Gallardo",
+        "posicao": "PD, CA",
+        "overall": 80
+      },
+      {
+        "nome": "Tobar",
+        "posicao": "CA",
+        "overall": 82
+      },
+      {
+        "nome": "Ibáñez",
+        "posicao": "PE",
+        "overall": 78
+      },
+      {
+        "nome": "Pérez",
+        "posicao": "CA",
+        "overall": 75
+      }
+    ],"Emelec": [
+      {
+        "nome": "Maggeregger",
+        "posicao": "GOL",
+        "overall": 78
+      },
+      {
+        "nome": "Delgado",
+        "posicao": "GOL",
+        "overall": 69
+      },
+      {
+        "nome": "José Román",
+        "posicao": "LD, ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Lucio Calonga",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Felipe Mina",
+        "posicao": "ZAG",
+        "overall": 74
+      },
+      {
+        "nome": "Cruz Ávila",
+        "posicao": "LE",
+        "overall": 73
+      },
+      {
+        "nome": "Carlos Pineda",
+        "posicao": "VOL, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Galo Pulido",
+        "posicao": "VOL",
+        "overall": 72
+      },
+      {
+        "nome": "Jorge Bolaños",
+        "posicao": "MC, MEI",
+        "overall": 82
+      },
+      {
+        "nome": "Héctor Gauna",
+        "posicao": "MEI, CA",
+        "overall": 76
+      },
+      {
+        "nome": "Enrique Raymondi",
+        "posicao": "PD, CA",
+        "overall": 80
+      },
+      {
+        "nome": "Avelino Guillén",
+        "posicao": "CA",
+        "overall": 76
+      },
+      {
+        "nome": "Merizalde",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Iris López",
+        "posicao": "PE",
+        "overall": 74
+      },
+      {
+        "nome": "Echeverría",
+        "posicao": "CA, PD",
+        "overall": 73
+      }
+    ],"9 de Octubre": [
+      {
+        "nome": "Mendieta",
+        "posicao": "GOL",
+        "overall": 71
+      },
+      {
+        "nome": "Lozano",
+        "posicao": "GOL",
+        "overall": 66
+      },
+      {
+        "nome": "Héctor Morales",
+        "posicao": "LD, ZAG",
+        "overall": 72
+      },
+      {
+        "nome": "Campoverde",
+        "posicao": "ZAG",
+        "overall": 69
+      },
+      {
+        "nome": "Cirilo Fernández",
+        "posicao": "ZAG",
+        "overall": 71
+      },
+      {
+        "nome": "Alcívar",
+        "posicao": "LE",
+        "overall": 68
+      },
+      {
+        "nome": "Guime",
+        "posicao": "VOL, MC",
+        "overall": 70
+      },
+      {
+        "nome": "Chico Pinto",
+        "posicao": "MC, MEI",
+        "overall": 74
+      },
+      {
+        "nome": "Macías",
+        "posicao": "MC",
+        "overall": 68
+      },
+      {
+        "nome": "Ernesto Guerra",
+        "posicao": "MEI, CA",
+        "overall": 73
+      },
+      {
+        "nome": "Atilio López",
+        "posicao": "CA, MEI",
+        "overall": 75
+      },
+      {
+        "nome": "Carlos Alberto Raffo",
+        "posicao": "CA",
+        "overall": 77
+      },
+      {
+        "nome": "Balseca",
+        "posicao": "PD",
+        "overall": 69
+      },
+      {
+        "nome": "Muñoz",
+        "posicao": "PE",
+        "overall": 68
+      },
+      {
+        "nome": "Fernández",
+        "posicao": "CA",
+        "overall": 67
+      }
+    ],"Olimpia": [
+      {
+        "nome": "Núñez",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Pérez",
+        "posicao": "GOL",
+        "overall": 69
+      },
+      {
+        "nome": "Vicente Bobadilla",
+        "posicao": "LD, ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Idalino Monges",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Lezcano",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Reyes",
+        "posicao": "ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "E. González",
+        "posicao": "LE",
+        "overall": 74
+      },
+      {
+        "nome": "Zaracho",
+        "posicao": "VOL, MC",
+        "overall": 76
+      },
+      {
+        "nome": "Ocampo",
+        "posicao": "MC, VOL",
+        "overall": 75
+      },
+      {
+        "nome": "Valdez",
+        "posicao": "MC, MEI",
+        "overall": 74
+      },
+      {
+        "nome": "Benicio Ferreira",
+        "posicao": "MEI, CA",
+        "overall": 78
+      },
+      {
+        "nome": "Torres",
+        "posicao": "PD",
+        "overall": 73
+      },
+      {
+        "nome": "Gerardo González",
+        "posicao": "CA",
+        "overall": 77
+      },
+      {
+        "nome": "Paniagua",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Apocada",
+        "posicao": "PE, CA",
+        "overall": 74
+      },
+      {
+        "nome": "Juan Carlos Rojas",
+        "posicao": "PE",
+        "overall": 76
+      }
+    ],"Guaraní": [
+      {
+        "nome": "Isidro Alonso",
+        "posicao": "GOL",
+        "overall": 77
+      },
+      {
+        "nome": "Aguilera",
+        "posicao": "GOL",
+        "overall": 74
+      },
+      {
+        "nome": "Fabián Muñoz",
+        "posicao": "LD, ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Patiño",
+        "posicao": "ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Sergio Rojas",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Ovidio Mencia",
+        "posicao": "LE, ZAG",
+        "overall": 79
+      },
+      {
+        "nome": "Igarza",
+        "posicao": "VOL, MC",
+        "overall": 77
+      },
+      {
+        "nome": "Araújo",
+        "posicao": "VOL",
+        "overall": 75
+      },
+      {
+        "nome": "Cecilio Martínez",
+        "posicao": "MC, VOL",
+        "overall": 76
+      },
+      {
+        "nome": "Arsenio Valdez",
+        "posicao": "MEI, MC",
+        "overall": 79
+      },
+      {
+        "nome": "Oppe Quiñónez",
+        "posicao": "MEI, CA",
+        "overall": 81
+      },
+      {
+        "nome": "Juárez",
+        "posicao": "PD, CA",
+        "overall": 77
+      },
+      {
+        "nome": "Juan Graciano González",
+        "posicao": "CA",
+        "overall": 80
+      },
+      {
+        "nome": "Genaro García",
+        "posicao": "PE",
+        "overall": 77
+      },
+      {
+        "nome": "Felipe Osorio",
+        "posicao": "CA",
+        "overall": 76
+      }
+    ],"Alianza Lima": [
+      {
+        "nome": "Bazán",
+        "posicao": "GOL",
+        "overall": 77
+      },
+      {
+        "nome": "Lara",
+        "posicao": "GOL",
+        "overall": 72
+      },
+      {
+        "nome": "Lavalle",
+        "posicao": "LD, ZAG",
+        "overall": 75
+      },
+      {
+        "nome": "Juan de la Vega",
+        "posicao": "ZAG",
+        "overall": 78
+      },
+      {
+        "nome": "Guzmán",
+        "posicao": "ZAG",
+        "overall": 74
+      },
+      {
+        "nome": "Grimaldo",
+        "posicao": "ZAG, VOL",
+        "overall": 75
+      },
+      {
+        "nome": "Héctor Valle",
+        "posicao": "LE",
+        "overall": 73
+      },
+      {
+        "nome": "Mario Catalá",
+        "posicao": "VOL, MC",
+        "overall": 74
+      },
+      {
+        "nome": "Sánchez",
+        "posicao": "MC",
+        "overall": 72
+      },
+      {
+        "nome": "Zavala",
+        "posicao": "MC, MEI",
+        "overall": 73
+      },
+      {
+        "nome": "Pitín Zegarra",
+        "posicao": "MEI, MC",
+        "overall": 83
+      },
+      {
+        "nome": "Babalú Martínez",
+        "posicao": "PD, PE",
+        "overall": 77
+      },
+      {
+        "nome": "Perico León",
+        "posicao": "CA",
+        "overall": 84
+      },
+      {
+        "nome": "Julio Baylón",
+        "posicao": "PD, CA",
+        "overall": 78
+      },
+      {
+        "nome": "Cubillas",
+        "posicao": "MEI, PE",
+        "overall": 76
+      },
+      {
+        "nome": "Cavalheiro",
+        "posicao": "PE",
+        "overall": 75
+      }
+    ],"Universitario": [
+      {
+        "nome": "Dimas Zegarra",
+        "posicao": "GOL",
+        "overall": 78
+      },
+      {
+        "nome": "Rubén Correa",
+        "posicao": "GOL",
+        "overall": 75
+      },
+      {
+        "nome": "Ismael Soria",
+        "posicao": "LD, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "José Fernández",
+        "posicao": "ZAG",
+        "overall": 83
+      },
+      {
+        "nome": "Héctor Chumpitaz",
+        "posicao": "ZAG",
+        "overall": 86
+      },
+      {
+        "nome": "Jorge Fernández",
+        "posicao": "ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Nicolás Fuentes",
+        "posicao": "LE",
+        "overall": 83
+      },
+      {
+        "nome": "Luis Cruzado",
+        "posicao": "VOL, MC",
+        "overall": 82
+      },
+      {
+        "nome": "Arguedas",
+        "posicao": "VOL, ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Roberto Chale",
+        "posicao": "MC, MEI",
+        "overall": 81
+      },
+      {
+        "nome": "Alejandro Guzmán",
+        "posicao": "MC, MEI",
+        "overall": 76
+      },
+      {
+        "nome": "Calatayud",
+        "posicao": "PD",
+        "overall": 81
+      },
+      {
+        "nome": "Ángel Uribe",
+        "posicao": "CA",
+        "overall": 83
+      },
+      {
+        "nome": "Cassaretto",
+        "posicao": "CA",
+        "overall": 80
+      },
+      {
+        "nome": "Enrique Rodríguez",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Víctor Lobatón",
+        "posicao": "PE, CA",
+        "overall": 78
+      }
+    ],"Peñarol": [
+      {
+        "nome": "Mazurkiewicz",
+        "posicao": "GOL",
+        "overall": 89
+      },
+      {
+        "nome": "Taibo",
+        "posicao": "GOL",
+        "overall": 76
+      },
+      {
+        "nome": "Pablo Forlán",
+        "posicao": "LD, ZAG",
+        "overall": 86
+      },
+      {
+        "nome": "Lezcano",
+        "posicao": "ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Nelson Díaz",
+        "posicao": "ZAG",
+        "overall": 80
+      },
+      {
+        "nome": "Omar Caetano",
+        "posicao": "LE",
+        "overall": 84
+      },
+      {
+        "nome": "Néstor Gonçalves",
+        "posicao": "VOL, ZAG",
+        "overall": 88
+      },
+      {
+        "nome": "Julio César Cortés",
+        "posicao": "MC, MEI",
+        "overall": 83
+      },
+      {
+        "nome": "Pedro Rocha", "posicao": "MEI, MC",
+        "overall": 90
+      },
+      {
+        "nome": "Abbadie",
+        "posicao": "PD",
+        "overall": 85
+      },
+      {
+        "nome": "Héctor Silva",
+        "posicao": "MEI, CA",
+        "overall": 85
+      },
+      {
+        "nome": "Alberto Spencer",
+        "posicao": "CA",
+        "overall": 92
+      },
+      {
+        "nome": "Juan Joya",
+        "posicao": "PE",
+        "overall": 86
+      },
+      {
+        "nome": "Tabaré González",
+        "posicao": "LD, VOL",
+        "overall": 77
+      },
+      {
+        "nome": "Alfano",
+        "posicao": "CA",
+        "overall": 75
+      }
+    ],"Nacional": [
+      {
+        "nome": "Sosa",
+        "posicao": "GOL",
+        "overall": 83
+      },
+      {
+        "nome": "Bazzano",
+        "posicao": "GOL",
+        "overall": 73
+      },
+      {
+        "nome": "Baeza",
+        "posicao": "LD, ZAG",
+        "overall": 76
+      },
+      {
+        "nome": "Manicera",
+        "posicao": "ZAG",
+        "overall": 85
+      },
+      {
+        "nome": "Emilio Álvarez",
+        "posicao": "ZAG",
+        "overall": 84
+      },
+      {
+        "nome": "Cincunegui",
+        "posicao": "LE, ZAG",
+        "overall": 77
+      },
+      {
+        "nome": "Mujica",
+        "posicao": "LE",
+        "overall": 81
+      },
+      {
+        "nome": "Montero Castillo",
+        "posicao": "VOL, ZAG",
+        "overall": 82
+      },
+      {
+        "nome": "Milton Viera",
+        "posicao": "VOL, MC",
+        "overall": 83
+      },
+      {
+        "nome": "Domingo Pérez",
+        "posicao": "MC, MEI",
+        "overall": 80
+      },
+      {
+        "nome": "Virgili",
+        "posicao": "MEI, MC",
+        "overall": 77
+      },
+      {
+        "nome": "Oyarbide",
+        "posicao": "MEI, CA",
+        "overall": 82
+      },
+      {
+        "nome": "Urruzmendi",
+        "posicao": "PD",
+        "overall": 80
+      },
+      {
+        "nome": "Célio Taveira",
+        "posicao": "CA",
+        "overall": 87
+      },
+      {
+        "nome": "Julio César Morales",
+        "posicao": "PE",
+        "overall": 84
+      }
+    ],"Lara FC": [
+      {
+        "nome": "Cotta",
+        "posicao": "GOL",
+        "overall": 69
+      },
+      {
+        "nome": "Mendoza",
+        "posicao": "GOL",
+        "overall": 64
+      },
+      {
+        "nome": "Zequinha",
+        "posicao": "LD, ZAG",
+        "overall": 70
+      },
+      {
+        "nome": "Arévalo",
+        "posicao": "ZAG",
+        "overall": 68
+      },
+      {
+        "nome": "Morales",
+        "posicao": "ZAG",
+        "overall": 66
+      },
+      {
+        "nome": "Colmenares",
+        "posicao": "LE",
+        "overall": 65
+      },
+      {
+        "nome": "Paulinho",
+        "posicao": "VOL, MC",
+        "overall": 71
+      },
+      {
+        "nome": "Didí",
+        "posicao": "MC, VOL",
+        "overall": 70
+      },
+      {
+        "nome": "Sánchez",
+        "posicao": "MC",
+        "overall": 66
+      },
+      {
+        "nome": "João",
+        "posicao": "MEI, MC",
+        "overall": 69
+      },
+      {
+        "nome": "Bezerra",
+        "posicao": "MEI, CA",
+        "overall": 72
+      },
+      {
+        "nome": "Nunes",
+        "posicao": "PD",
+        "overall": 68
+      },
+      {
+        "nome": "Jair",
+        "posicao": "CA",
+        "overall": 70
+      },
+      {
+        "nome": "Rodríguez",
+        "posicao": "CA",
+        "overall": 65
+      },
+      {
+        "nome": "Pérez",
+        "posicao": "PE",
+        "overall": 66
+      }
+    ],"Deportivo Italia": [
+      {
+        "nome": "Vito Fasano",
+        "posicao": "GOL",
+        "overall": 76
+      },
+      {
+        "nome": "Gómez",
+        "posicao": "GOL",
+        "overall": 65
+      },
+      {
+        "nome": "Tenorio",
+        "posicao": "LD, ZAG",
+        "overall": 71
+      },
+      {
+        "nome": "Vicente Arruda",
+        "posicao": "ZAG",
+        "overall": 74
+      },
+      {
+        "nome": "Augusto Nitti",
+        "posicao": "ZAG",
+        "overall": 73
+      },
+      {
+        "nome": "Tacoronte",
+        "posicao": "LE",
+        "overall": 69
+      },
+      {
+        "nome": "Zarzur",
+        "posicao": "VOL, MC",
+        "overall": 73
+      },
+      {
+        "nome": "Rui",
+        "posicao": "MC, VOL",
+        "overall": 72
+      },
+      {
+        "nome": "Mendonça",
+        "posicao": "MC",
+        "overall": 68
+      },
+      {
+        "nome": "Delman",
+        "posicao": "MEI, PE",
+        "overall": 73
+      },
+      {
+        "nome": "Zeica",
+        "posicao": "PD, CA",
+        "overall": 72
+      },
+      {
+        "nome": "Nivaldo",
+        "posicao": "CA",
+        "overall": 75
+      },
+      {
+        "nome": "Scarapechia",
+        "posicao": "CA",
+        "overall": 74
+      },
+      {
+        "nome": "Ochoa",
+        "posicao": "PE",
+        "overall": 67
+      },
+      {
+        "nome": "Moreno",
+        "posicao": "CA",
+        "overall": 66
+      }
+    ]
   }
+}
 }
